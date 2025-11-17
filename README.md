@@ -28,5 +28,3 @@ This project generates custom passwords, allowing the user to choose how many le
     ```
 4. Follow the instructions to set the amount of letters, symbols, and numbers you want.
 
-## Example
-
